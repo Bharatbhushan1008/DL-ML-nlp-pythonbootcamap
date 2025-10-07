@@ -1,2 +1,2 @@
 # DL-ML-nlp-pythonbootcamap
-I start a new learning for it , form udemy Krish Naik Sir
+I start a new learning form udemy -  Krish Naik Sir
